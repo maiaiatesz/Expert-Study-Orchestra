@@ -1,0 +1,19 @@
+{
+  "futas": "pelda-futas",
+  "adatmod": 1,
+  "lezarva": true,
+  "adatok": [
+    {"id": "A001", "megnevezes": "innovációt bevezető kkv-k aránya", "ertek": 34.2, "mertekegyseg": "%",
+     "alapsokasag": 312, "idoszak": "2024", "forras_id": null,
+     "forras_leiras": "fiktív példafelmérés, 2024, n=312", "szamitas": "a Q14 igen-válaszok aránya az érvényes válaszokra",
+     "allapot": "ellenorzott", "felhasznalas": ["3"]},
+    {"id": "A002", "megnevezes": "támogatást igénybe vevő kkv-k aránya", "ertek": 11.5, "mertekegyseg": "%",
+     "alapsokasag": 312, "idoszak": "2024", "forras_id": null,
+     "forras_leiras": "fiktív példafelmérés, 2024, n=312", "szamitas": "a Q21 igen-válaszok aránya az érvényes válaszokra",
+     "allapot": "ellenorzott", "felhasznalas": ["3"]},
+    {"id": "A003", "megnevezes": "a program kedvezményezettjeinek száma", "ertek": 1840, "mertekegyseg": "db",
+     "alapsokasag": null, "idoszak": "2019-2023", "forras_id": "F002", "forras_leiras": null,
+     "szamitas": null, "allapot": "ellenorzott", "felhasznalas": ["4"]}
+  ],
+  "utkozesek": []
+}

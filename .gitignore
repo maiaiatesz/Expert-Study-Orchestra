@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# A futások a szakértő saját anyagát tartalmazzák: alapértelmezésben nem kerülnek a repóba.
+futas/*
+!futas/.gitkeep
+*.docx
+*.pdf
+!peldak/**/*.docx
+.DS_Store

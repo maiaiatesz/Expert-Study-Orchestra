@@ -1,0 +1,36 @@
+{
+  "futas": "pelda-futas",
+  "irany": {
+    "kerdes": "Milyen innovációs támogatási formák érik el a kistérségi kkv-kat, és hol csúszik el az illeszkedés?",
+    "fo_allitas": "A támogatási kínálat a formalizált, kutatásalapú innovációra van tervezve, miközben a kkv-k többsége gyakorlatalapú, használat közbeni fejlesztést végez.",
+    "cimzett": "kamarai döntéshozó és szakpolitikai partner",
+    "szukites_javaslat": null
+  },
+  "fejezetek": [
+    {
+      "szam": "3", "cim": "Eredmények", "mit_allit": "A támogatást igénybe vevő kkv-k köre szűk, és nem azonos az innovációt végzők körével.",
+      "terjedelem_szo": 900, "cimketerv": ["TÉNY", "ÉRTELMEZÉS"],
+      "adatigeny": [
+        {"id": "AI-01", "mi": "innovációt bevezető kkv-k aránya", "varhato_forras": "saját felmérés", "ha_nincs": "a fejezet a támogatási statisztikára szűkül"},
+        {"id": "AI-02", "mi": "támogatást igénybe vevők aránya", "varhato_forras": "saját felmérés", "ha_nincs": "nyitott tétel"}
+      ],
+      "forrasigeny": [
+        {"id": "FI-01", "reteg": "hatter", "mit_tamaszt_ala": "a támogatási rendszer célrendszere", "forrastipus": "strategiai_dokumentum", "keresheto_leiras": "hatályos nemzeti innovációs stratégia kkv-fejezete", "feltett_hianyossag": null}
+      ],
+      "alfejezetek": []
+    },
+    {
+      "szam": "4", "cim": "Nemzetközi gyakorlat", "mit_allit": "A gyakorlatalapú innovációra szabott támogatási formák máshol léteznek, és átvételük feltételekhez kötött.",
+      "terjedelem_szo": 700, "cimketerv": ["TÉNY", "KÖVETKEZTETÉS"],
+      "adatigeny": [],
+      "forrasigeny": [
+        {"id": "FI-02", "reteg": "gyakorlat", "mit_tamaszt_ala": "egy működő, gyakorlatalapú innovációt támogató program leírása", "forrastipus": "ertekelesi_jelentes", "keresheto_leiras": "regionális innovációs voucher program értékelése", "feltett_hianyossag": "a formalizált pályázati forma kiszűri a kisebb, nem kutatásalapú fejlesztőket"}
+      ],
+      "alfejezetek": []
+    }
+  ],
+  "abraterv": [
+    {"id": "abra_innovacio_es_tamogatas", "tipus": "adatabra", "mit_mutat": "az innovációt végzők és a támogatást igénybe vevők körének eltérése", "adatigeny_id": "AI-01", "arany": "16:9"}
+  ],
+  "nyitott_tetelek": ["a kistérségi lebontás megbízhatósága a mintaméret miatt"]
+}

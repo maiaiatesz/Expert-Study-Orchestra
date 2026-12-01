@@ -1,0 +1,13 @@
+Expert Study Orchestra
+Copyright 2026 Makai Attila Lajos
+
+Ez a mű a következő Apache License 2.0 alatt közzétett projekt architektúráját és
+promptlogikáját ülteti át szakértői és szakpolitikai anyagok készítésére:
+
+  PaperOrchestra — https://github.com/google-research/paper-orchestra
+  Copyright 2026 Google LLC
+  Licensed under the Apache License, Version 2.0
+
+Az eredeti forráskódját ez a mű nem tartalmazza; a megvalósítás önálló. A hivatkozott
+tanulmány: Song, Y., Song, Y., Pfister, T., & Yoon, J. (2026). PaperOrchestra: A Multi-Agent
+Framework for Automated AI Research Paper Writing. arXiv:2604.05018.

@@ -1,0 +1,26 @@
+{
+  "futas": "pelda-futas",
+  "lezarva": true,
+  "idoablak": {"tol": "2015", "ig": "2026-11"},
+  "forrasok": [
+    {"id": "F001", "tipus": "strategiai_dokumentum", "szerzo": "Példa Minisztérium", "ev": 2023,
+     "cim": "Nemzeti innovációs stratégia (fiktív példa)", "kiado": "Példa Minisztérium",
+     "azonosito": {"tipus": "url", "ertek": "https://pelda.gov.hu/strategia"},
+     "allapot": "feloldott", "prioritas": "P0", "reteg": "hatter", "forrasigeny_id": "FI-01",
+     "mit_tamaszt_ala": "a támogatási rendszer deklarált célrendszere", "felhasznalas": ["3"], "megjegyzes": "fiktív példaforrás"},
+    {"id": "F002", "tipus": "ertekelesi_jelentes", "szerzo": "Példa Kutatóintézet", "ev": 2024,
+     "cim": "Regionális innovációs voucher program értékelése (fiktív példa)", "kiado": "Példa Kutatóintézet",
+     "azonosito": {"tipus": "doi", "ertek": "10.0000/pelda.2024.001"},
+     "allapot": "feloldott", "prioritas": "P0", "reteg": "gyakorlat", "forrasigeny_id": "FI-02",
+     "mit_tamaszt_ala": "egy gyakorlatalapú innovációt támogató program működése és korlátai", "felhasznalas": ["4"], "megjegyzes": "fiktív példaforrás"},
+    {"id": "F003", "tipus": "tanulmany", "szerzo": "Példa Szerző", "ev": 2019,
+     "cim": "A gyakorlatalapú innováció fogalmi kerete (fiktív példa)", "kiado": "Példa Kiadó",
+     "azonosito": {"tipus": "doi", "ertek": "10.0000/pelda.2019.044"},
+     "allapot": "feloldott", "prioritas": "P1", "reteg": "hatter", "forrasigeny_id": "FI-01",
+     "mit_tamaszt_ala": "a gyakorlatalapú és a kutatásalapú innováció elhatárolása", "felhasznalas": ["4"], "megjegyzes": "fiktív példaforrás"}
+  ],
+  "nem_talalt": [
+    {"forrasigeny_id": "FI-02", "mit_kerestunk": "kistérségi szintű hatásértékelés ugyanerről a programról",
+     "hol": "kiadói oldal, értékelési adatbázis", "kovetkezmeny": "a 4. fejezet a regionális szintre szűkül, kistérségi állítás nem szerepel"}
+  ]
+}

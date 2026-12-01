@@ -1,0 +1,16 @@
+{
+  "megrendelo": "Példa Kereskedelmi és Iparkamara (fiktív)",
+  "muttipus": "kamarai-helyzetelemzes",
+  "nyelv": "hu",
+  "terjedelem": {"oldal_korlat": 25, "szo_korlat": 9500},
+  "fejezetrend": ["Vezetői összefoglaló", "Bevezetés", "Módszertan", "Eredmények",
+                  "Nemzetközi gyakorlat", "Javaslatok", "Hatókör és korlátok"],
+  "hivatkozasi_stilus": "szerzo_ev",
+  "tizedesjel": ",",
+  "ezres_csoportosito": " ",
+  "betutipus": "Calibri",
+  "betumeret": 11,
+  "leadas_formatum": ["docx", "pdf"],
+  "ai_hasznalat_megjelolese": true,
+  "megjegyzes": "Példafájl a repó szkriptjeinek bemutatásához. Az adatok fiktívek."
+}

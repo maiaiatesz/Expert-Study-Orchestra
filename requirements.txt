@@ -1,0 +1,3 @@
+# Az ellenőrző szkriptek csak a Python standard könyvtárát használják.
+# A docx előállításához kell:
+python-docx>=1.1
