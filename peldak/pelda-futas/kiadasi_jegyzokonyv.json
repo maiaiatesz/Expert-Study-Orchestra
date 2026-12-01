@@ -1,0 +1,18 @@
+{
+ "futas": "pelda-futas",
+ "kiadas_ideje": "2026-12-01T09:48:25+01:00",
+ "forras_osszesen": 3,
+ "ebbol_P0": 2,
+ "ellenorizendo": 0,
+ "hivatkozott_forras": 3,
+ "adat_osszesen": 3,
+ "fel_nem_oldott_jeloles": 0,
+ "nyitott_tetelek": [
+  "a kistérségi lebontás megbízhatósága a szakértő döntésére vár"
+ ],
+ "kimenet": "peldak/pelda-futas/tanulmany.docx",
+ "szakertoi_jovahagyas": {
+  "nev": null,
+  "datum": null
+ }
+}
